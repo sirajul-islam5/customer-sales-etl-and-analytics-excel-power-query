@@ -28,12 +28,6 @@ The dataset covers 15,180 Danish customer records with intentional quality issue
 
 ---
 
-## Applied Steps
-
-![Applied Steps](applied_steps.png)
-
----
-
 ## ETL Snippet
 
 ![ETL Snippet](etl_snippet.png)
