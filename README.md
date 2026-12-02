@@ -12,7 +12,7 @@ The dataset covers 15,180 Danish customer records with intentional quality issue
 
 ---
 
-## Dashboard Preview
+## Summary Dashboard
 
 ![Dashboard](Dashboard.png)
 
@@ -25,6 +25,12 @@ The dataset covers 15,180 Danish customer records with intentional quality issue
 
 ### Cleaned Data (After Cleaning)
 ![Cleaned Data](Cleaned_Data.png)
+
+---
+
+## Data Quality Log
+
+![Data Quality Log](data_quality_log.png)
 
 ---
 
