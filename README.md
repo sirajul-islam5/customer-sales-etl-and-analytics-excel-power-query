@@ -1,13 +1,6 @@
 # Customer Sales ETL and Analytics — Power Query (Excel) 
 
 An ETL and analytics project built in Excel using Power Query. Raw, messy Danish customer sales data was extracted, cleaned, transformed, and loaded into a structured format, then analyzed through a multi-visual Excel dashboard covering revenue, product performance, regional trends, and payment methods.  
-
----
-
-## Project Overview
-
-Real-world data is almost never clean. This project simulates the full data pipeline a business analyst would run before any reporting can begin — starting with genuinely messy source data and ending with a polished, insight-ready dashboard.
-
 The dataset covers 15,180 Danish customer records with intentional quality issues including inconsistent casing, mixed gender values, blank fields, inconsistent country spellings, and non-standardized categorical values — all resolved through Power Query transformations before any analysis was performed.
 
 ---
