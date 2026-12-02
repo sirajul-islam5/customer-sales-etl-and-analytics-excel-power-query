@@ -64,6 +64,14 @@ The raw CSV (`Danish_Messy_Customer_Sales_Data.csv`) contained multiple data qua
 
 ---
 
+###  Data Quality Assessment & Cleaning Log
+
+As part of the Power Query ETL workflow, I performed data quality checks and addressed 12 major data quality issues, including duplicate records, inconsistent values, missing data, invalid ages, unrealistic salaries, and incorrect data types.
+
+The log below summarizes the identified data quality issues and the corresponding cleaning actions performed during the data transformation process.
+
+---
+
 ## Workbook Structure
 
 This project is organized across multiple sheets:
