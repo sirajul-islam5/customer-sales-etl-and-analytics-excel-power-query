@@ -8,29 +8,29 @@ The dataset covers 15,180 Danish customer records with intentional quality issue
 
 ## ETL Snippet
 
-![ETL Snippet](etl_snippet.png)
+![ETL Snippet](Images/etl_snippet.png)
 
 ---
 
 ## Summary Dashboard
 
-![Dashboard](dashboard.png)
+![Summary Dashboard](Images/dashboard.png)
 
 ---
 
 ## Raw Data vs Cleaned Data 
 
 ### Raw Data (Before Cleaning)
-![Raw Data](raw_data.png)
+![Raw Data](Images/raw_data.png)
 
 ### Cleaned Data (After Cleaning)
-![Cleaned Data](cleaned_data.png)
+![Cleaned Data](Images/cleaned_data.png)
 
 ---
 
 ## Data Quality Log
 
-![Data Quality Log](data_quality_log.png)
+![Data Quality Log](Images/data_quality_log.png)
 
 ---
 
