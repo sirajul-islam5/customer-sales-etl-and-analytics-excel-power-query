@@ -135,11 +135,13 @@ This project is organized across multiple sheets:
 
 | File | Description |
 |------|-------------|
-| `Danish_Messy_Customer_Sales_Data.csv` | Raw source data with intentional quality issues |
+| `danish_messy_customer_sales_data.csv` | Raw source data with intentional quality issues |
 | `Customer_Sales_ETL_and_Analytics.xlsx` | Full workbook — Power Query ETL + cleaned data + dashboard |
-| `Raw_Data.png` | Screenshot of the raw messy data before cleaning |
-| `Cleaned_Data.png` | Screenshot of the cleaned data after Power Query |
-| `Dashboard.png` | Screenshot of the final analytics dashboard |
+| `raw_data.png` | Screenshot of the raw messy data before cleaning |
+| `cleaned_data.png` | Screenshot of the cleaned data after Power Query |
+| `dashboard.png` | Screenshot of the final analytics dashboard |
+| `etl_snippet.png` | Screenshot of the ETL Snippet |
+| `data_quality_log.png` | Screenshot of the Data Quality Log |
 
 ---
 
