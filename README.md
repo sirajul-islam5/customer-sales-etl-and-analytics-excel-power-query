@@ -78,11 +78,11 @@ This project is organized across multiple sheets:
 
 | Sheet | Purpose |
 |-------|---------|
-| Raw_Data (via Power Query) | Connected source from the CSV file |
+| Raw_Data | Connected source from the CSV file |
 | Cleaned_Data | Transformed output after all Power Query steps |
 | Data_Quality_Log | Documentation of the transformation actions performed in Power Query |
-| Pivot_Summary | Created summary tables from Cleaned_Data using Pivot Tables |
-| Dashboard | Final analytics view with charts and KPI cards |
+| Pivot_Tables | Created summary tables from Cleaned_Data using Pivot Tables |
+| Summary_Dashboard | Final analytics view with charts and KPI cards |
 
 ---
 
