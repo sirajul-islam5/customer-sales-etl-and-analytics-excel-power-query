@@ -4,6 +4,12 @@ An ETL and analytics project built in Excel using Power Query. Raw, messy Danish
 
 The dataset covers 15,180 Danish customer records with intentional quality issues including inconsistent casing, mixed gender values, blank fields, inconsistent country spellings, and non-standardized categorical values — all resolved through Power Query transformations before any analysis was performed.
 
+--- 
+
+## ETL Snippet
+
+![ETL Snippet](etl_snippet.png)
+
 ---
 
 ## Summary Dashboard
@@ -25,12 +31,6 @@ The dataset covers 15,180 Danish customer records with intentional quality issue
 ## Data Quality Log
 
 ![Data Quality Log](data_quality_log.png)
-
----
-
-## ETL Snippet
-
-![ETL Snippet](etl_snippet.png)
 
 ---
 
