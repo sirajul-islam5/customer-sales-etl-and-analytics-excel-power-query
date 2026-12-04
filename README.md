@@ -60,7 +60,7 @@ The raw CSV (`Danish_Messy_Customer_Sales_Data.csv`) contained multiple data qua
 | `Customer_Status` | "ACTIVE", "active", "Active" mixed casing | Standardized to proper case |
 | `Join_Date` | Showing as `########` (column too narrow) | Formatted correctly as date |
 | `Salary` | Inconsistent formatting | Cleaned and typed as number |
-| Blank cells | Various columns had missing values | Filled or flagged appropriately |
+| `Blank cells` | Various columns had missing values | Filled or flagged appropriately |
 
 ---
 
