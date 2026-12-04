@@ -14,17 +14,17 @@ The dataset covers 15,180 Danish customer records with intentional quality issue
 
 ## Summary Dashboard
 
-![Dashboard](Dashboard.png)
+![Dashboard](dashboard.png)
 
 ---
 
 ## Raw Data vs Cleaned Data 
 
 ### Raw Data (Before Cleaning)
-![Raw Data](Raw_Data.png)
+![Raw Data](raw_data.png)
 
 ### Cleaned Data (After Cleaning)
-![Cleaned Data](Cleaned_Data.png)
+![Cleaned Data](cleaned_data.png)
 
 ---
 
