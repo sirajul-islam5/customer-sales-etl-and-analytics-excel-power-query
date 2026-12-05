@@ -6,46 +6,9 @@ The dataset covers 15,180 Danish customer records with intentional quality issue
 
 --- 
 
-## ETL Snippet
+## ETL Process — Power Query
 
-![ETL Snippet](Images/etl_snippet.png)
-
----
-
-## Summary Dashboard
-
-![Summary Dashboard](Images/dashboard.png)
-
----
-
-## Raw Data vs Cleaned Data 
-
-### Raw Data (Before Cleaning)
-![Raw Data](Images/raw_data.png)
-
-### Cleaned Data (After Cleaning)
-![Cleaned Data](Images/cleaned_data.png)
-
----
-
-## Data Quality Log
-
-![Data Quality Log](Images/data_quality_log.png)
-
----
-
-## Dashboard KPIs
-
-| Metric | Value |
-|--------|-------|
-| Total Records | 15,000 |
-| Total Revenue | 7,715,238,197 |
-| Top Revenue City | Køge |
-| Total Units Sold | 98,005 |
-
----
-
-## ETL Process — What Was Cleaned
+![ETL Process](Images/etl_snippet.png)
 
 The raw CSV (`Danish_Messy_Customer_Sales_Data.csv`) contained multiple data quality issues across its columns. Here is what was identified and fixed in Power Query:
 
@@ -61,6 +24,62 @@ The raw CSV (`Danish_Messy_Customer_Sales_Data.csv`) contained multiple data qua
 | `Join_Date` | Showing as `########` (column too narrow) | Formatted correctly as date |
 | `Salary` | Inconsistent formatting | Cleaned and typed as number |
 | `Blank cells` | Various columns had missing values | Filled or flagged appropriately |
+
+---
+
+## Summary Dashboard
+
+![Summary Dashboard](Images/dashboard.png)
+
+The final Excel dashboard answered five key business questions about Danish customer sales performance 
+
+### KPI Summary
+
+| Metric | Value |
+|--------|-------|
+| Total Records | 15,000 |
+| Total Revenue | 7,715,238,197 (≈ 7.7B) |
+| Top Revenue City | Køge |
+| Total Units Sold | 98,005 |
+
+---
+
+## Raw Data vs Cleaned Data 
+
+### Raw Data (Before Cleaning)
+![Raw Data](Images/raw_data.png)
+
+The raw dataset came with **15,180 records** and **26+ columns** covering customer demographics, salary, department, acquisition channel, purchase history, revenue, payment method, and complaint status — all heavily polluted with inconsistencies.  
+
+### Cleaned Data (After Cleaning)
+![Cleaned Data](Images/cleaned_data.png)
+
+After running all Power Query steps, every column reached **100% Valid, 0% Error, 0% Empty** as confirmed by the Power Query column quality indicators. The dataset was fully standardized and ready for dashboard analysis.  
+
+---
+
+## Data Quality Log
+
+![Data Quality Log](Images/data_quality_log.png)
+
+I documented every data quality issue found and the action taken to fix it:
+
+| Issue No. | Data Quality Issue | Cleaning Action |
+|-----------|--------------------|-----------------|
+| 1 | Duplicate Records | Identified and removed duplicate records |
+| 2 | Inconsistent Country Values | Fixed country names and variations |
+| 3 | Errors in Gender Column | Assigned appropriate gender names |
+| 4 | Invalid Age | Fixed invalid age issues |
+| 5 | Missing Values in Several Columns | Filled realistic values for missing cells |
+| 6 | Different Values for Same Departments | Standardized the department names |
+| 7 | Unrealistic Salary | Used the median for fixing the salary issues |
+| 8 | Inconsistent Channel Names | Fixed the channel names |
+| 9 | Missing Customer Status | Replaced "Unknown" word to fix the issue |
+| 10 | Inconsistent Values in Lead Source Column | Filled missing values in that column |
+| 11 | Inconsistent Payment Status | Fixed the inconsistency of that column |
+| 12 | Incorrect Data Types | Corrected the incorrect data types of several columns |
+
+**Tool used:** Power Query | **Starting records:** 15,180 → **Final records after deduplication:** 15,000
 
 ---
 
