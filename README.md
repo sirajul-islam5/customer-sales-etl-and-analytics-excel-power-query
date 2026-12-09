@@ -44,6 +44,35 @@ The final Excel dashboard answered five key business questions about Danish cust
 
 ---
 
+## Pivot Chart Insights
+
+### 1. City Revenue Performance
+![Which Cities Generate The Most Revenue?](Images/pivot_charts_1.png)
+
+Køge leads all cities with roughly 406.5M in revenue, followed closely by Helsingør (399.7M) and Esbjerg (397.8M). The gap between first and tenth place (Roskilde, 388.4M) is under 5%, showing a evenly distributed revenue base rather than dependence on a single city. Total revenue across the top 10 cities is approximately 3.94B.
+
+### 2. Top Customer Segments
+![Top 3 Customer Segments](Images/pivot_charts_2.png)
+
+The Consumer segment dominates with about 2.13B in revenue, nearly half of the 4.46B total across the top three segments. Corporate (1.17B) and SMB (1.15B) contribute almost equally, making Consumer the clear priority for growth and retention strategies. The top-city view (Køge, 406.5M) is included alongside as a reference point.
+
+### 3. Regional Revenue Performance
+![Revenue Performance Across Regions](Images/pivot_charts_3.png)
+
+Central Denmark Region is the top performer at approximately 2.68B, followed by the Region of Southern Denmark (1.91B) and the Capital Region (1.57B). North Denmark Region contributes the least at about 381M, indicating the greatest room for market expansion. Together, the five regions account for roughly 7.72B in total revenue.
+
+### 4. Revenue by Payment Method
+![Which payment method contributes the most revenue?](Images/pivot_charts_4.png)
+
+MobilePay is the standout payment method at approximately 1.73B, nearly double any other option. Card, Not Specified, Bank Transfer, and Online Payment each fall in a narrow 851M to 879M range. This highlights MobilePay's central role in customer checkout behavior and suggests it should remain a priority for payment integration.
+
+### 5. Product Revenue Performance
+![Product Revenue Performance](Images/pivot_charts_5.png)
+
+Printer leads product revenue at roughly 735.5M, with Smartphone (718.8M) and Headset (715.1M) close behind. The top seven products sit within a tight 706M to 735M band, while Tablet, Laptop, Keyboard, and Power Bank trail slightly, with Power Bank lowest at 671.3M. Overall product revenue totals about 7.72B, showing a balanced portfolio with no single product overly dominant.
+
+---
+
 ## Raw Data vs Cleaned Data 
 
 ### Raw Data (Before Cleaning)
@@ -105,35 +134,6 @@ This project is organized across multiple sheets:
 
 ---
 
-## Dashboard Sections
-
-**1. KPI Summary Cards**
-- Total Records: 15,000
-- Total Revenue: 7.7 Billion
-- Top Revenue City: Køge
-- Total Units Sold: 98,005
-
-**2. Revenue Performance Across Regions**
-- Horizontal bar chart comparing revenue across Denmark's 5 regions
-- Central Denmark Region and Region of Southern Denmark lead in total revenue
-
-**3. Product Revenue Performance**
-- Bar chart comparing revenue across 11 product categories: Headset, Keyboard, Laptop, Monitor, Mouse, Power Bank, Printer, Router, Smartphone, SSD, and Tablet
-- Printer and Router recorded the highest product revenues
-
-**4. Top 3 Customer Segments**
-- Donut chart showing revenue split across: Consumer, Corporate, and SMB segments
-
-**5. Which Cities Generate the Most Revenue?**
-- Bar chart comparing 10 major Danish cities by revenue
-- Køge recorded the highest city-level revenue, significantly ahead of other cities
-
-**6. Which Payment Method Contributes the Most Revenue?**
-- Horizontal bar chart comparing 5 payment methods: Bank Transfer, Card, MobilePay, Not Specified, and Online Payment
-- MobilePay dominates at 1,725,602,918 — nearly double the next highest method
-
----
-
 ## Tools & Features Used
 
 | Feature | Purpose |
@@ -159,6 +159,11 @@ This project is organized across multiple sheets:
 | `raw_data.png` | Screenshot of the raw messy data before cleaning |
 | `cleaned_data.png` | Screenshot of the cleaned data after Power Query |
 | `dashboard.png` | Screenshot of the final analytics dashboard |
+| `pivot_charts_1.png` | Screenshot of the first pivot chart |
+| `pivot_charts_2.png` | Screenshot of the second pivot chart |
+| `pivot_charts_3.png` | Screenshot of the third pivot chart |
+| `pivot_charts_4.png` | Screenshot of the fourth pivot chart |
+| `pivot_charts_5.png` | Screenshot of the fifth pivot chart |
 | `etl_snippet.png` | Screenshot of the ETL Snippet |
 | `data_quality_log.png` | Screenshot of the Data Quality Log |
 
