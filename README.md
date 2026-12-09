@@ -29,7 +29,7 @@ The raw CSV (`Danish_Messy_Customer_Sales_Data.csv`) contained multiple data qua
 
 ## Summary Dashboard
 
-![Summary Dashboard](Images/dashboard.png)
+![Summary Dashboard](Images/dashboard_preview.png)
 
 The final Excel dashboard answered five key business questions about Danish customer sales performance 
 
