@@ -176,6 +176,8 @@ This project is organized across multiple sheets:
 | `pivot_charts_3.png` | Screenshot of the third pivot chart |
 | `pivot_charts_4.png` | Screenshot of the fourth pivot chart |
 | `pivot_charts_5.png` | Screenshot of the fifth pivot chart |
+| `pq_applied_steps_1.png` | Screenshot of the applied steps first half |
+| `pq_applied_steps_2.png` | Screenshot of the applied steps second half |
 | `etl_snippet.png` | Screenshot of the ETL Snippet |
 | `data_quality_log.png` | Screenshot of the Data Quality Log |
 
