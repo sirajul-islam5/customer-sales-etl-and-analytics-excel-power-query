@@ -80,6 +80,18 @@ Printer leads product revenue at roughly 735.5M, with Smartphone (718.8M) and He
 
 The raw dataset came with **15,180 records** and **26+ columns** covering customer demographics, salary, department, acquisition channel, purchase history, revenue, payment method, and complaint status — all heavily polluted with inconsistencies.  
 
+#### Data Cleaning & Transformation (Power Query)
+
+##### 1. Data Preparation Workflow (Steps 1 to 22)
+![Power Query Applied Steps - Part 1](Images/pq_applied_steps_1.png)
+
+The cleaning process begins by loading the source data, promoting the first row to headers, and assigning appropriate data types. Duplicate records are then removed, and text fields are trimmed twice to eliminate leading and trailing spaces that cause silent mismatches. The first round of Replace Value steps corrects inconsistent entries, and Capitalize Each Word standardizes text casing. Data types are re-applied afterward to keep column formats consistent.
+
+##### 2. Standardization & Final Refinement (Steps 23 to 43)
+![Power Query Applied Steps - Part 2](Images/pq_applied_steps_2.png)
+
+The second half continues the cleanup with additional Replace Value steps, mainly on categorical fields such as city, region, payment method, and product names. Capitalize Each Word is applied repeatedly as new columns are cleaned, and data types are re-confirmed along the way. The result is a consistent, analysis-ready dataset, which is why the pivot tables and charts above group cleanly without duplicate or misspelled categories.
+
 ### Cleaned Data (After Cleaning)
 ![Cleaned Data](Images/cleaned_data.png)
 
