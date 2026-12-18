@@ -199,4 +199,4 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ---
 
-> *This is a self-driven project created for learning and portfolio purposes.*
+> *The project is created for learning and portfolio purposes.*
