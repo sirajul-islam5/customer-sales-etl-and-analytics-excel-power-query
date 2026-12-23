@@ -124,44 +124,6 @@ I documented every data quality issue found and the action taken to fix it:
 
 ---
 
-##  Data Quality Assessment & Cleaning Log
-
-As part of the Power Query ETL workflow, I performed data quality checks and addressed 12 major data quality issues, including duplicate records, inconsistent values, missing data, invalid ages, unrealistic salaries, and incorrect data types.
-
-The log below summarizes the identified data quality issues and the corresponding cleaning actions performed during the data transformation process.
-
----
-
-## Workbook Structure
-
-This project is organized across multiple sheets:
-
-| Sheet | Purpose |
-|-------|---------|
-| Raw_Data | Connected source from the CSV file |
-| Cleaned_Data | Transformed output after all Power Query steps |
-| Data_Quality_Log | Documentation of the transformation actions performed in Power Query |
-| Pivot_Tables | Created summary tables from Cleaned_Data using Pivot Tables |
-| Summary_Dashboard | Final analytics view with charts and KPI cards |
-
----
-
-## Tools & Features Used
-
-| Feature | Purpose |
-|---------|---------|
-| Power Query (ETL) | Extract, clean, and transform raw CSV data |
-| Data Type Conversion | Correcting dates, numbers, and text fields |
-| Value Standardization | Fixing inconsistent gender, country, status values |
-| Proper Case / Trim | Resolving mixed casing and whitespace issues |
-| Pivot Tables | Aggregating cleaned data for dashboard visuals |
-| Bar Charts | Revenue by region, product, city, payment method |
-| Donut Chart | Customer segment distribution |
-| KPI Cards | Summary metrics at the top of the dashboard |
-| Excel Table Formatting | Structured, filterable data layout |
-
----
-
 ## Project Presentation
 
 To go beyond the dashboard, I turned this project into a **7-slide PowerPoint presentation** that explains the work in business-friendly language: what was wrong with the data, how it was fixed, and what the cleaned data shows.
@@ -208,16 +170,36 @@ To go beyond the dashboard, I turned this project into a **7-slide PowerPoint pr
 
 </details>
 
-### Why I Added This
+---
 
-A dashboard shows the numbers, but a professional also has to **explain them to people who were not in the project**. The deck was my practice at telling the story in order:
+## Workbook Structure
 
-1. What the data looked like before
-2. What I did to fix it
-3. What the clean data shows
-4. What questions it raises
+This project is organized across multiple sheets:
 
-Slide 6 is worded as **"focused commercial questions, not automatic answers"** on purpose. The patterns show *where to look*, but the dataset alone cannot explain *why* they happen.
+| Sheet | Purpose |
+|-------|---------|
+| Raw_Data | Connected source from the CSV file |
+| Cleaned_Data | Transformed output after all Power Query steps |
+| Data_Quality_Log | Documentation of the transformation actions performed in Power Query |
+| Pivot_Tables | Created summary tables from Cleaned_Data using Pivot Tables |
+| Summary_Dashboard | Final analytics view with charts and KPI cards |
+
+---
+
+## Tools & Features Used
+
+| Feature | Purpose |
+|---------|---------|
+| Power Query (ETL) | Extract, clean, and transform raw CSV data |
+| Data Type Conversion | Correcting dates, numbers, and text fields |
+| Value Standardization | Fixing inconsistent gender, country, status values |
+| Proper Case / Trim | Resolving mixed casing and whitespace issues |
+| Pivot Tables | Aggregating cleaned data for dashboard visuals |
+| Bar Charts | Revenue by region, product, city, payment method |
+| Donut Chart | Customer segment distribution |
+| KPI Cards | Summary metrics at the top of the dashboard |
+| Excel Table Formatting | Structured, filterable data layout |
+| PowerPoint | Project Presentation |
 
 ---
 
